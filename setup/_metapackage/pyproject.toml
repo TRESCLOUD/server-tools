@@ -1,0 +1,16 @@
+[project]
+name = "odoo-addons-oca-server-tools"
+version = "20.0.20261203.0"
+dependencies = [
+    "odoo-addon-auto_backup==20.0.*",
+    "odoo-addon-base_cron_exclusion==20.0.*",
+    "odoo-addon-base_view_inheritance_extension==20.0.*",
+    "odoo-addon-scheduler_error_mailer==20.0.*",
+    "odoo-addon-tracking_manager==20.0.*",
+    "odoo-addon-upgrade_analysis==20.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 20.0",
+]
